@@ -1,1 +1,14 @@
 Welcome to my blog for this project! I will be providing weekly updates outlining my progress. This will contain many thoughts, achievements, failures and next steps - hopefully in accordance with the project plan. However, the project plan may change as I unravel the interesting topic of GPGPU.
+
+Part 1 - Data Structures and Research
+
+
+May 9-15
+For the first week of the project I made some good progress reading up on compute shaders managing to implement Conway’s Game of Life. Without going into too much detail, I implemented the game on the CPU a couple of months back and ran into performance issues as the texture size started to get into the 1024x1024 range. Implementing the same algorithm with the compute shaders I was still able to process texture sizes upwards of 8192x8192 relatively quickly. During the week I ran into multiple bugs which required some basic debugging techniques and got a good feel for developing compute shader programs. Additionally, I spent some time trying to optimize the shaders, though the only breakthrough I had was changing attribute numthreads[(32, 32, 1)] to numthreads[(8, 8, 1)] which gave a substantial performance increase. I need to do a bit more research on GPU architecture and behavior to understand what caused this performance increase.
+
+Starting to think about the goals for next week and I can definitely see the need for some more advanced debugging techniques. Being able to attach a debugger and see the value of shader variables would be a huge plus but I have no idea if this is currently possible, especially with Unity being in the middle.
+
+http://docs.unity3d.com/Manual/SL-DebuggingD3D11ShadersWithVS.html
+This seemed promising until it prompted me to either install Internet Explorer 11 or Windows 8. May be able to run it at home on my Windows 8 box.
+
+Another goal for next week would be to set up a simple particle physics example on the GPU. I could attempt to utilize some of the work I have already done when porting the Cyclone physics engine from C++ to C#. Ballistic.cs might be a good starting point for a simple example.
