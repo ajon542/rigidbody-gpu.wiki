@@ -1,0 +1,1 @@
+Welcome to my blog for this project! I will be providing weekly updates outlining my progress. This will contain many thoughts, achievements, failures and next steps - hopefully in accordance with the project plan. However, the project plan may change as I unravel the interesting topic of GPGPU.
