@@ -15,7 +15,7 @@ During the week I ran into multiple bugs which required some basic debugging tec
     [numthreads(8,8,1)]
     void CSMain (uint2 id : SV_DispatchThreadID)
 
-This gave a sustantial performance increase as indicated by the Unity GPU profiler tool. However, I need to do a bit more research on GPU behavior to understand what caused this performance increase.
+This gave a substantial performance increase as indicated by the Unity GPU profiler tool. However, I need to do a bit more research on GPU behavior to understand what caused this performance increase.
 
 Starting to think about the goals for next week and I can definitely see the need for some more advanced debugging techniques. Being able to attach a debugger and see the value of shader variables would be a huge plus but I have no idea if this is currently possible, especially with Unity being in the middle.
 
