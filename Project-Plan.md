@@ -6,9 +6,9 @@ One part of the project that might cause additional complexity is the shape of t
 
 #### Plan
 The project description is split into six parts:
-Data Structures and Research
-Computation of Particle Values
-Grid Generation
-Collision Detection and Reaction
-Computation of Momenta
-Computation of Position and Quaternion
+- Data Structures and Research
+- Computation of Particle Values
+- Grid Generation
+- Collision Detection and Reaction
+- Computation of Momenta
+- Computation of Position and Quaternion
