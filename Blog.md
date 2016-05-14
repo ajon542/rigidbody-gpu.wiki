@@ -5,7 +5,17 @@ Welcome to my blog for this project! I will be providing weekly updates outlinin
 #### May 9-15
 For the first week of the project I made some good progress reading up on compute shaders managing to implement Conway’s Game of Life. Without going into too much detail, I implemented the game on the CPU a couple of months back and ran into performance issues as the texture size started to get into the 1024x1024 range. I was learning javascript and NodeJS at the time so my lack of knowledge may have had some impact on performance too. Implementing the same algorithm with the compute shaders I was able to process texture sizes upwards of 8192x8192 relatively quickly.
 
-During the week I ran into multiple bugs which required some basic debugging techniques and got a good feel for developing compute shader programs. Additionally, I spent some time trying to optimize the shaders, though the only breakthrough I had was changing attribute numthreads[(32, 32, 1)] to numthreads[(8, 8, 1)] which gave a substantial performance increase. I need to do a bit more research on GPU architecture and behavior to understand what caused this performance increase.
+During the week I ran into multiple bugs which required some basic debugging techniques and got a good feel for developing compute shader programs. Additionally, I spent some time trying to optimize the shaders, though the only major breakthrough I had was changing the numthreads attribute.
+
+    // From:
+    [numthreads(32,32,1)]
+    void CSMain (uint2 id : SV_DispatchThreadID)
+
+    // To:
+    [numthreads(8,8,1)]
+    void CSMain (uint2 id : SV_DispatchThreadID)
+
+This gave a sustantial performance increase as indicated by the Unity GPU profiler tool. However, I need to do a bit more research on GPU behavior to understand what caused this performance increase.
 
 Starting to think about the goals for next week and I can definitely see the need for some more advanced debugging techniques. Being able to attach a debugger and see the value of shader variables would be a huge plus but I have no idea if this is currently possible, especially with Unity being in the middle.
 
