@@ -17,6 +17,8 @@ During the week I ran into multiple bugs which required some basic debugging tec
 
 This gave a substantial performance increase as indicated by the Unity GPU profiler tool. However, I need to do a bit more research on GPU behavior to understand what caused this performance increase.
 
+The final day of the week was spent implementing a simple physics example using stock unity collision detection and rigid body physics. The scene was set such that 5000 spheres were dropped onto a plane. I pushed the limits up to 10000 spheres and the framerate dropped considerably. I added a simple cube that could be moved around the scene, interacting with the spheres. I still need to prevent the balls from falling outside the allocated region of the plane.
+
 Starting to think about the goals for next week and I can definitely see the need for some more advanced debugging techniques. Being able to attach a debugger and see the value of shader variables would be a huge plus but I have no idea if this is currently possible, especially with Unity being in the middle.
 
 http://docs.unity3d.com/Manual/SL-DebuggingD3D11ShadersWithVS.html
