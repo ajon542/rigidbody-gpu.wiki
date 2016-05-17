@@ -25,3 +25,8 @@ http://docs.unity3d.com/Manual/SL-DebuggingD3D11ShadersWithVS.html
 This seemed promising until it prompted me to either install Internet Explorer 11 or Windows 8. May be able to run it at home on my Windows 8 box.
 
 Another goal for next week would be to set up a simple particle physics example on the GPU. I could attempt to utilize some of the work I have already done when porting the Cyclone physics engine from C++ to C#. Ballistic.cs might be a good starting point for a simple example.
+
+#### May 16-22
+This week started off with investigating the debugging of DirectX 11 shaders with Visual Studio. I found out quickly that you cannot debug compute shaders. The example on their website was pretty straight forward and I was able to hit a break point in the shader however, I was unable to step through the code and many of the variables were null. Attaching the debugger was hit and miss, for some vertex shaders it would not attach and others it would. Maybe the one it attached to was the custom one written by me? Additionally, there were multiple vertex and fragment shaders in what is called the "Graphics Pixel History" and none of their names were familiar (VS-973 or PS-502). The entire process is a little confusing at the moment.
+
+
