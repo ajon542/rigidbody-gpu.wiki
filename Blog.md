@@ -31,4 +31,8 @@ This week started off with investigating the debugging of DirectX 11 shaders wit
 
 One interesting part of the debugging that I found a little more useful was the Frame Analysis feature. This feature includes the running time of every draw call made and where it was spending that time. This could definitely be useful in optimizing shaders down the line.
 
+I managed to meet one of the goals set for this week to implement a simple particle physics example using compute shaders. The example uses a compute buffer full of particles. The particle structure is almost identical to what I used in the Cyclone physics engine port. The particle is integrated and the resulting information processed in Unity to generate the new position of the objects. This information should be kept on the GPU to maximize performance when the number of particles grow.
+
+During the week I have been working on an additional task to provide some sort of post-processing shader to create the effect of looking through glass. We essentially have a scene full of many many objects and we want to add a screen effect over the top of a portion of the screen. For the most part the shader has been provided as-is and the task I am faced with is integrating it in a nice way to the Unity engine and making it easy for the artist and game developer to utilize in their game. Initially, a render to texture was attempted but this incurred much confusion in trying to get the texture coordinated matched up. The next idea was to try something called a "grab pass". This essentially grabs a texture of what is rendered behind a particular object. Almost exactly what we need here.
+
 
