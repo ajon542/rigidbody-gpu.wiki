@@ -37,14 +37,14 @@ During the week I have been working on an additional task to provide some sort o
 
 I finally had a chance to start thinking about the task at hand again and managed to set up a scene that contained numerous balls, much like the scene created before except that every particle was integrated on the GPU. The data was then copied back to the CPU where each ball game object was updated with the value. Most of the time was obviously spent copying the data to CPU. This needed to be resolved. Here is an overview of the basic tests I had run:
 
-| Ball Count 	|   	|   	|   	|   	|
+| Ball Count 	|  CPU FPS 	| GPU FPS  	|   	|   	|
 |---	|---	|---	|---	|---	|
-| 1000  	|   	|   	|   	|   	|
-| 5000  	|   	|   	|   	|   	|
-| 10000  	|   	|   	|   	|   	|
-| 20000  	|   	|   	|   	|   	|
-| 30000  	|   	|   	|   	|   	|
-| 40000  	|   	|   	|   	|   	|
+| 1000  	|  60 	|   	|   	|   	|
+| 5000  	|  60 	|   	|   	|   	|
+| 10000  	|  24 	|   	|   	|   	|
+| 20000  	|   7	|   	|   	|   	|
+| 30000  	|   5	|   	|   	|   	|
+| 40000  	|   5	|   	|   	|   	|
 The first idea that I had to get around this was to generate the vertices from each of the particle positions in a geometry shader. We could pass the particle data into the shader and just start generating vertices. however, there is one limitation on the geometry shaders in that they can only generate a maximum of 32 vertices. How are we going to generate many thousands of vertices.
 
 The second idea that I came up with was to generate a temporary mesh with the required number of vertices. This mesh would be sent to the vertex shader but not rendered. This way the geometry shader will be run many more times and we will be able to generate all the required geometry.
