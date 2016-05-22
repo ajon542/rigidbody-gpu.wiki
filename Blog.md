@@ -36,6 +36,7 @@ I managed to meet one of the goals set for this week to implement a simple parti
 During the week I have been working on an additional task to provide some sort of post-processing shader to create the effect of looking through glass. We essentially have a scene full of many many objects and we want to add a screen effect over the top of a portion of the screen. For the most part the shader has been provided as-is and the task I am faced with is integrating it in a nice way to the Unity engine and making it easy for the artist and game developer to utilize in their game. Initially, a render to texture was attempted but this incurred much confusion in trying to get the texture coordinated matched up. The next idea was to try something called a "grab pass". This essentially grabs a texture of what is rendered behind a particular object. Almost exactly what we need here.
 
 I finally had a chance to start thinking about the task at hand again and managed to set up a scene that contained numerous balls, much like the scene created before except that every particle was integrated on the GPU. The data was then copied back to the CPU where each ball game object was updated with the value. Here is an overview of the basic tests I had run:
+
 | Ball Count 	|  CPU FPS 	| GPU FPS |
 |---	|---	|---	|---	|
 | 1000  	|  60 	|  60 	| 
