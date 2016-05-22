@@ -35,8 +35,7 @@ I managed to meet one of the goals set for this week to implement a simple parti
 
 During the week I have been working on an additional task to provide some sort of post-processing shader to create the effect of looking through glass. We essentially have a scene full of many many objects and we want to add a screen effect over the top of a portion of the screen. For the most part the shader has been provided as-is and the task I am faced with is integrating it in a nice way to the Unity engine and making it easy for the artist and game developer to utilize in their game. Initially, a render to texture was attempted but this incurred much confusion in trying to get the texture coordinated matched up. The next idea was to try something called a "grab pass". This essentially grabs a texture of what is rendered behind a particular object. Almost exactly what we need here.
 
-I finally had a chance to start thinking about the task at hand again and managed to set up a scene that contained numerous balls, much like the scene created before except that every particle was integrated on the GPU. The data was then copied back to the CPU where each ball game object was updated with the value. Most of the time was obviously spent copying the data to CPU. This needed to be resolved. Here is an overview of the basic tests I had run:
-
+I finally had a chance to start thinking about the task at hand again and managed to set up a scene that contained numerous balls, much like the scene created before except that every particle was integrated on the GPU. The data was then copied back to the CPU where each ball game object was updated with the value. Here is an overview of the basic tests I had run:
 | Ball Count 	|  CPU FPS 	| GPU FPS |
 |---	|---	|---	|---	|
 | 1000  	|  60 	|  60 	| 
@@ -45,8 +44,11 @@ I finally had a chance to start thinking about the task at hand again and manage
 | 20000  	|   7	|  14 	|
 | 30000  	|   5	|  10 	| 
 | 40000  	|   5	|   8	| 
-The first idea that I had to get around this was to generate the vertices from each of the particle positions in a geometry shader. We could pass the particle data into the shader and just start generating vertices. however, there is one limitation on the geometry shaders in that they can only generate a maximum of 32 vertices. How are we going to generate many thousands of vertices.
+Most of the time was obviously spent copying the data to CPU. This needed to be resolved. The first idea that I had to get around this was to generate the vertices from each of the particle positions in a geometry shader. We could pass the particle data into the shader and just start generating vertices. however, there is one limitation on the geometry shaders in that they can only generate a maximum of 32 vertices. How are we going to generate many thousands of vertices.
 
 The second idea that I came up with was to generate a temporary mesh with the required number of vertices. This mesh would be sent to the vertex shader but not rendered. This way the geometry shader will be run many more times and we will be able to generate all the required geometry.
 
+The last part of the weekend was spent going over the shader lab documentation for the stencil buffer and trying to figure out exactly how it works.
+
+#### May 23-29
 
