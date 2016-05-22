@@ -2,29 +2,7 @@ Welcome to my blog for this project! I will be providing weekly updates outlinin
 
 ### Part 1 - Data Structures and Research
 
-#### May 9-15
-For the first week of the project I made some good progress reading up on compute shaders managing to implement Conway’s Game of Life. Without going into too much detail, I implemented the game on the CPU a couple of months back and ran into performance issues as the texture size started to get into the 1024x1024 range. I was learning javascript and NodeJS at the time so my lack of knowledge may have had some impact on performance too. Implementing the same algorithm with the compute shaders I was able to process texture sizes upwards of 8192x8192 relatively quickly.
-
-During the week I ran into multiple bugs which required some basic debugging techniques and got a good feel for developing compute shader programs. Additionally, I spent some time trying to optimize the shaders, though the only major breakthrough I had was changing the numthreads attribute.
-
-    // From:
-    [numthreads(32,32,1)]
-    void CSMain (uint2 id : SV_DispatchThreadID)
-
-    // To:
-    [numthreads(8,8,1)]
-    void CSMain (uint2 id : SV_DispatchThreadID)
-
-This gave a substantial performance increase as indicated by the Unity GPU profiler tool. However, I need to do a bit more research on GPU behavior to understand what caused this performance increase.
-
-The final day of the week was spent implementing a simple physics example using stock unity collision detection and rigid body physics. The scene was set such that 5000 spheres were dropped onto a plane while pushing the limits with up to 10000 spheres. As expected, the dropped considerably. I added a cube along with a drag-and-drop script that could be moved around the scene, interacting with the spheres. The balls need to have to be constrained from falling outside the allocated region of the plane.
-
-Starting to think about the goals for next week and I can definitely see the need for some more advanced debugging techniques. Being able to attach a debugger and see the value of shader variables would be a huge plus but I have no idea if this is currently possible, especially with Unity being in the middle.
-
-http://docs.unity3d.com/Manual/SL-DebuggingD3D11ShadersWithVS.html
-This seemed promising until it prompted me to either install Internet Explorer 11 or Windows 8. May be able to run it at home on my Windows 8 box.
-
-Another goal for next week would be to set up a simple particle physics example on the GPU. I could attempt to utilize some of the work I have already done when porting the Cyclone physics engine from C++ to C#. Ballistic.cs might be a good starting point for a simple example.
+#### May 23-29
 
 #### May 16-22
 This week started off with investigating the debugging of DirectX 11 shaders with Visual Studio. I found out quickly that you cannot debug compute shaders. The example on their website was pretty straight forward and I was able to hit a break point in the shader however, I was unable to step through the code and many of the variables were null. Attaching the debugger was hit and miss, for some vertex shaders it would not attach and others it would. Maybe the one it attached to was the custom one written by me? Not sure, there were multiple vertex and fragment shaders in what is called the "Graphics Pixel History" and none of their names were familiar (VS-973 or PS-502). The entire process is a little confusing at the moment.
@@ -51,5 +29,26 @@ The second idea that I came up with was to generate a temporary mesh with the re
 
 The last part of the weekend was spent going over the shader lab documentation for the stencil buffer and trying to figure out exactly how it works.
 
-#### May 23-29
+#### May 9-15
+For the first week of the project I made some good progress reading up on compute shaders managing to implement Conway’s Game of Life. Without going into too much detail, I implemented the game on the CPU a couple of months back and ran into performance issues as the texture size started to get into the 1024x1024 range. I was learning javascript and NodeJS at the time so my lack of knowledge may have had some impact on performance too. Implementing the same algorithm with the compute shaders I was able to process texture sizes upwards of 8192x8192 relatively quickly.
 
+During the week I ran into multiple bugs which required some basic debugging techniques and got a good feel for developing compute shader programs. Additionally, I spent some time trying to optimize the shaders, though the only major breakthrough I had was changing the numthreads attribute.
+
+    // From:
+    [numthreads(32,32,1)]
+    void CSMain (uint2 id : SV_DispatchThreadID)
+
+    // To:
+    [numthreads(8,8,1)]
+    void CSMain (uint2 id : SV_DispatchThreadID)
+
+This gave a substantial performance increase as indicated by the Unity GPU profiler tool. However, I need to do a bit more research on GPU behavior to understand what caused this performance increase.
+
+The final day of the week was spent implementing a simple physics example using stock unity collision detection and rigid body physics. The scene was set such that 5000 spheres were dropped onto a plane while pushing the limits with up to 10000 spheres. As expected, the dropped considerably. I added a cube along with a drag-and-drop script that could be moved around the scene, interacting with the spheres. The balls need to have to be constrained from falling outside the allocated region of the plane.
+
+Starting to think about the goals for next week and I can definitely see the need for some more advanced debugging techniques. Being able to attach a debugger and see the value of shader variables would be a huge plus but I have no idea if this is currently possible, especially with Unity being in the middle.
+
+http://docs.unity3d.com/Manual/SL-DebuggingD3D11ShadersWithVS.html
+This seemed promising until it prompted me to either install Internet Explorer 11 or Windows 8. May be able to run it at home on my Windows 8 box.
+
+Another goal for next week would be to set up a simple particle physics example on the GPU. I could attempt to utilize some of the work I have already done when porting the Cyclone physics engine from C++ to C#. Ballistic.cs might be a good starting point for a simple example.
