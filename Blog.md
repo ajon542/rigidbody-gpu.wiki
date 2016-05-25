@@ -3,6 +3,7 @@ Welcome to my blog for this project! I will be providing weekly updates outlinin
 ### Part 1 - Data Structures and Research
 
 #### May 23-29
+The Unity project contained a number of scenes and files which were poorly named mainly due to prototyping and experimentation in the first two weeks. These are now cleaned up and the project structure makes a little more sense.
 
 #### May 16-22
 This week started off with investigating the debugging of DirectX 11 shaders with Visual Studio. I found out quickly that you cannot debug compute shaders. The example on their website was pretty straight forward and I was able to hit a break point in the shader however, I was unable to step through the code and many of the variables were null. Attaching the debugger was hit and miss, for some vertex shaders it would not attach and others it would. Maybe the one it attached to was the custom one written by me? Not sure, there were multiple vertex and fragment shaders in what is called the "Graphics Pixel History" and none of their names were familiar (VS-973 or PS-502). The entire process is a little confusing at the moment.
