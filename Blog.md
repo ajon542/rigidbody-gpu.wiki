@@ -11,6 +11,8 @@ The first part of the chapter covers torque. I worked through a couple of exampl
 
 The second part of the chapter covers the moment of inertia and how to calculate the inertia tensor, or "mass matrix". I'm not going to spend much time on the details of the calculations here but it is quite interesting. The appendix references a number of inertia tensors for common shapes which will be used as a basis for the calculations.
 
+
+
 #### May 16-22
 This week started off with investigating the debugging of DirectX 11 shaders with Visual Studio. I found out quickly that you cannot debug compute shaders. The example on their website was pretty straight forward and I was able to hit a break point in the shader however, I was unable to step through the code and many of the variables were null. Attaching the debugger was hit and miss, for some vertex shaders it would not attach and others it would. Maybe the one it attached to was the custom one written by me? Not sure, there were multiple vertex and fragment shaders in what is called the "Graphics Pixel History" and none of their names were familiar (VS-973 or PS-502). The entire process is a little confusing at the moment.
 
