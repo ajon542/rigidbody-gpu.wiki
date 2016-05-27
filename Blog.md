@@ -15,6 +15,8 @@ The last part of the chapter touches on something that I was thinking about all 
 
 Considering how interesting some of the math is, especially the rigidbody rotation parts, I have decided I want to spend another week or so just learning all the related formulas and some of their origins. It's all well and good trying to implement the formulas on the GPU but I want to have a good understanding of each.
 
+Have a great weekend, I'm off to Nashville!
+
 #### May 16-22
 This week started off with investigating the debugging of DirectX 11 shaders with Visual Studio. I found out quickly that you cannot debug compute shaders. The example on their website was pretty straight forward and I was able to hit a break point in the shader however, I was unable to step through the code and many of the variables were null. Attaching the debugger was hit and miss, for some vertex shaders it would not attach and others it would. Maybe the one it attached to was the custom one written by me? Not sure, there were multiple vertex and fragment shaders in what is called the "Graphics Pixel History" and none of their names were familiar (VS-973 or PS-502). The entire process is a little confusing at the moment.
 
