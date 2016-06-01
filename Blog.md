@@ -2,6 +2,14 @@ Welcome to my blog for this project! I will be providing weekly updates outlinin
 
 ### Part 1 - Data Structures and Research
 
+#### May 30-June 5
+This week is going to be dedicated to refreshing my memory on 3 chapters in the book "Mathematics for Game Developers". The 3 chapters are:
+- Vector Calculus (limits, differentiation and integration)
+- Basic Physics (movement, force, momentum and energy)
+- Advanced Physics (angular movement, oscillations, center of mass and angular forces)
+
+The first thing I tackled was starting off having the acceleration as a constant value. You can integrate this function to get the equation of the velocity as a function of time. You can integrate further to get the equation of the position as a function of time. At this point you can construct a matrix representing the three equations to handle 3D vectors.
+
 #### May 23-29
 The Unity project contained a number of scenes and files which were poorly named mainly due to prototyping and experimentation in the first two weeks. These are now cleaned up and the project structure makes a little more sense.
 
