@@ -2,6 +2,9 @@ Welcome to my blog for this project! I will be providing weekly updates outlinin
 
 ### Part 1 - Data Structures and Research
 
+#### June 6-12
+This week is going to be continuing with the lecture on the MIT OCW website for physics. They give a good description of the formulas along woth plenty of insights into the history, derivations and applications.
+
 #### May 30-June 5
 This week is going to be dedicated to refreshing my memory on 3 chapters in the book "Mathematics for Game Developers". The 3 chapters are:
 - Vector Calculus (limits, differentiation and integration)
