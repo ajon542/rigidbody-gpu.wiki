@@ -5,6 +5,8 @@ Welcome to my blog for this project! I will be providing weekly updates outlinin
 #### June 6-12
 This week is going to be continuing with the lecture on the MIT OCW website for physics. They give a good description of the formulas along woth plenty of insights into the history, derivations and applications.
 
+By Tuesday I finally implemented the orientation integration example. The example now allows you to apply a force to a cube (and theoretically any other rigid body) at a given point and have that object rotate based on the inertia tensor. In order to get to this point, I needed to implement a number of methods including converting a quaternion to a rotation matrix, calculating the inverse of a matrix, multiplication of two quaternions and adding a vector3 to a quaternion. Once all these had been implemented it was pretty straight forward to integrate the rigid body orientation.
+
 #### May 30-June 5
 This week is going to be dedicated to refreshing my memory on 3 chapters in the book "Mathematics for Game Developers". The 3 chapters are:
 - Vector Calculus (limits, differentiation and integration)
