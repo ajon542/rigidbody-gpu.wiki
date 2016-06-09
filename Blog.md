@@ -20,9 +20,12 @@ Then:
 Applying the rules of complex numbers, the equation can be reduced to:
 
 `result.w = w1*w2 - x1*x2 - y1*y2 - z1*z2;`
-`result.x = w1*x2 + x1*w2 + y1*z2 - z1*y2;`
-`result.y = w1*y2 + y1*w2 + z1*x2 - x1*z2;`
-`result.z = w1*z2 + z1*w2 + x1*y2 - y1*x2;`
+
+`result.i = w1*x2 + x1*w2 + y1*z2 - z1*y2;`
+
+`result.j = w1*y2 + y1*w2 + z1*x2 - x1*z2;`
+
+`result.k = w1*z2 + z1*w2 + x1*y2 - y1*x2;`
 
 #### May 30-June 5
 This week is going to be dedicated to refreshing my memory on 3 chapters in the book "Mathematics for Game Developers". The 3 chapters are:
