@@ -14,6 +14,7 @@ Quaternion multiplication seemed a little bit more involved than I first thought
 `q2 = (x2i + y2j + z2k + w2);`
 
 Then:
+
 `q1 * q2 = (x1i + y1j + z1k + w1) * (x2i + y2j + z2k + w2);`
 
 Applying the rules of complex numbers, the equation can be reduced to:
