@@ -11,6 +11,7 @@ Quaternion multiplication seemed a little bit more involved than I first thought
 
 `
 q1 = (x1i + y1j + z1k + w1);
+
 q2 = (x2i + y2j + z2k + w2);
 `
 
@@ -23,8 +24,11 @@ Applying the rules of complex numbers, the equation can be reduced to:
 
 `
 result.w = w1*w2 - x1*x2 - y1*y2 - z1*z2;
+
 result.x = w1*x2 + x1*w2 + y1*z2 - z1*y2;
+
 result.y = w1*y2 + y1*w2 + z1*x2 - x1*z2;
+
 result.z = w1*z2 + z1*w2 + x1*y2 - y1*x2;
 `
 
