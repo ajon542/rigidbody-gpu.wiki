@@ -1,7 +1,7 @@
 Welcome to my blog for this project! I will be providing weekly updates outlining my progress. This will contain many thoughts, achievements, failures and next steps - hopefully in accordance with the project plan. However, the project plan may change as I unravel the interesting topic of GPGPU.
 
 #### June 13-19
-All weekend I worked on a programming challenge so I'm all programmed out.
+All weekend I worked on a programming challenge so I'm all programmed out. The specification for the programming challenge was private on hacker rank but for the most part was pretty straight forward. My initial implementation passed 5/10 of the assigned tests and the tests were hidden. There were a few ideas that I tried out based on some misunderstanding of the spec. None of these alternate ideas worked as well as I thought they may. There was only one further breakthrough that I had around midday on Sunday which allowed my program to pass 6/10 test cases. Overall, I enjoyed the challenge, though I'd definitely like to get some clarification and have the chance to improve the solution.
 
 #### June 6-12
 This week is going to be continuing with the lecture on the MIT OCW website for physics. They give a good description of the formulas along with plenty of insights into the history, derivations and applications.
