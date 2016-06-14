@@ -1,7 +1,5 @@
 Welcome to my blog for this project! I will be providing weekly updates outlining my progress. This will contain many thoughts, achievements, failures and next steps - hopefully in accordance with the project plan. However, the project plan may change as I unravel the interesting topic of GPGPU.
 
-### Part 1 - Data Structures and Research
-
 #### June 13-19
 All weekend I worked on a programming challenge so I'm all programmed out.
 
