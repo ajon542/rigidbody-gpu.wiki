@@ -2,8 +2,11 @@ Welcome to my blog for this project! I will be providing weekly updates outlinin
 
 ### Part 1 - Data Structures and Research
 
+#### June 13-19
+All weekend I worked on a programming challenge so I'm all programmed out.
+
 #### June 6-12
-This week is going to be continuing with the lecture on the MIT OCW website for physics. They give a good description of the formulas along woth plenty of insights into the history, derivations and applications.
+This week is going to be continuing with the lecture on the MIT OCW website for physics. They give a good description of the formulas along with plenty of insights into the history, derivations and applications.
 
 By Tuesday I finally implemented the orientation integration example. The example now allows you to apply a force to a cube (and theoretically any other rigid body) at a given point and have that object rotate based on the inertia tensor. In order to get to this point, I needed to implement a number of methods including converting a quaternion to a rotation matrix, calculating the inverse of a matrix, multiplication of two quaternions and adding a vector3 to a quaternion. Once all these had been implemented it was pretty straight forward to integrate the rigid body orientation.
 
