@@ -1,5 +1,12 @@
 Welcome to my blog for this project! I will be providing weekly updates outlining my progress. This will contain many thoughts, achievements, failures and next steps - hopefully in accordance with the project plan. However, the project plan may change as I unravel the interesting topic of GPGPU.
 
+#### June 20-26
+This week I spent little time on this project as I have been bogged down looking into memory leak issues on another project. Hackerrank invited me to try a challenge that only 50 or so people have attempted. I found this to be quite interesting. The challenge is here: https://www.hackerrank.com/challenges/lazy-white-falcon
+
+Initially, the implementation was based around an unrooted tree, performing a breadth-first-search for each query. Node value modifications were constant time since a map was kept to link each node to its identifier. On a 20000 node tree, my algorithm solved the problem in 24 seconds. This was much slower than the expected time of 3 seconds. After thinking about the path finding, I realized that a path could be found by finding the common ancestor of both nodes. This first involved turning the unrooted tree into a rooted tree. This is quite simple, just choose a node and breadth-first-search through, keeping track of the parent nodes. Now that each node knows of their parent, it is simple to find the common ancestor. With this method, the 20000 node problem was solved in 4 seconds. You can find the implementation so far at: https://github.com/ajon542/LazyWhiteFalcon
+
+This however, is still not good enough for some of the larger test cases of 100000. This leads me to believe there is a more optimal algorithm that has a possible constant time query. Now I just need to think of it...
+
 #### June 13-19
 All weekend I worked on a programming challenge so I'm all programmed out. The specification for the programming challenge was private on hacker rank but for the most part was pretty straight forward. My initial implementation passed 5/10 of the assigned tests and the tests were hidden. There were a few ideas that I tried out based on some misunderstanding of the spec. None of these alternate ideas worked as well as I thought they may. There was only one further breakthrough that I had around midday on Sunday which allowed my program to pass 6/10 test cases. Overall, I enjoyed the challenge, though I'd definitely like to get some clarification and have the chance to improve the solution.
 
